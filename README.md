@@ -33,12 +33,3 @@
 | [customer-sentiment-analysis](https://github.com/Akakiusz/customer-sentiment-analysis) | Rule-based sentiment analysis using Python & Pandas for customer feedback |
 | [small_python_games](https://github.com/Akakiusz/small_python_games) | Small browser-playable Python games — Mastermind and a number guessing game |
 
----
-
-## GitHub Stats
-
-![Ark's GitHub stats](https://github-readme-stats.vercel.app/api?username=Akakiusz&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akakiusz&layout=compact&theme=default)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Akakiusz&theme=default)
