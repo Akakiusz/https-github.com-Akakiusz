@@ -32,4 +32,3 @@
 | [simple-chat-bots](https://github.com/Akakiusz/simple-chat-bots) | Algorithms and data manipulation |
 | [customer-sentiment-analysis](https://github.com/Akakiusz/customer-sentiment-analysis) | Rule-based sentiment analysis using Python & Pandas for customer feedback |
 | [small_python_games](https://github.com/Akakiusz/small_python_games) | Small browser-playable Python games — Mastermind and a number guessing game |
-
