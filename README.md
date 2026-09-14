@@ -1,7 +1,11 @@
 # Hi, I am Arkadiusz Jedrzejewski
+
 **Data Analyst** exploring AI, data science, and automation | Building skills for the future of tech
+
 ---
-##  Tech Stack
+
+## Tech Stack
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -9,8 +13,11 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![NoSQL](https://img.shields.io/badge/NoSQL-4DB33D?style=flat&logo=mongodb&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+
 ---
-##  Featured Projects
+
+## Featured Projects
+
 | Project | Description |
 |---|---|
 | [Customer_Management_System](https://github.com/Akakiusz/Customer_Management_System) | Single-file customer management app with full CRUD — plain HTML, CSS & JavaScript, no libraries |
@@ -25,5 +32,13 @@
 | [simple-chat-bots](https://github.com/Akakiusz/simple-chat-bots) | Algorithms and data manipulation |
 | [customer-sentiment-analysis](https://github.com/Akakiusz/customer-sentiment-analysis) | Rule-based sentiment analysis using Python & Pandas for customer feedback |
 | [small_python_games](https://github.com/Akakiusz/small_python_games) | Small browser-playable Python games — Mastermind and a number guessing game |
+
 ---
-##  GitHub Stats
+
+## GitHub Stats
+
+![Ark's GitHub stats](https://github-readme-stats.vercel.app/api?username=Akakiusz&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akakiusz&layout=compact&theme=default)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Akakiusz&theme=default)
